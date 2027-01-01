@@ -13,7 +13,7 @@ An **Ola Ride-Hailing Operational Analysis** Power BI project (`1-ola-power-bi-p
 | `Ola Trips Operational Dashboard Analysis.pptx` | Operational analysis presentation deck |
 | `1-ola-power-bi-project-quick-steps.txt` | Power Query merge & DAX `conversion_rate` notes |
 | `ola-cabs.png` | Dashboard branding asset |
-| `PROJECT_REPORT.md` | Detailed project report |
+| `PROJECT_REPORT.pdf` | Detailed project report |
 
 ## How to Use
 
